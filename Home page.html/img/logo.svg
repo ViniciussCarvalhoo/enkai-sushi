@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Enkai sushi">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8935A" />
+      <stop offset="50%" stop-color="#A66E38" />
+      <stop offset="100%" stop-color="#7C4D1E" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B1F0E" />
+      <stop offset="100%" stop-color="#211006" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="4" />
+  <circle cx="100" cy="100" r="84" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-opacity="0.55" />
+  <!-- Stylized Ensō / Sun circle -->
+  <path d="M 100 42 A 42 42 0 1 1 62 66" fill="none" stroke="#F5EDE2" stroke-width="4.5" stroke-linecap="round" opacity="0.92" />
+  <!-- Subtle Seigaiha wave arcs -->
+  <path d="M 60 112 Q 80 98 100 112 T 140 112" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 68 122 Q 84 111 100 122 T 132 122" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  <!-- Crossed chopsticks -->
+  <line x1="72" y1="62" x2="132" y2="92" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round" />
+  <line x1="72" y1="74" x2="132" y2="86" stroke="#F5EDE2" stroke-width="2.2" stroke-linecap="round" opacity="0.9" />
+  <!-- Brand typography -->
+  <text x="100" y="148" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" letter-spacing="3" fill="#F5EDE2">ENKAI</text>
+  <text x="100" y="164" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="600" letter-spacing="4" fill="#C8935A">SUSHI</text>
+</svg>

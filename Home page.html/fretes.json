@@ -1,0 +1,96 @@
+{
+  "cidade": "Mogi das Cruzes",
+  "uf": "SP",
+  "bairros": [
+    {
+      "bairro": "Centro",
+      "valor_entrega": 8.00,
+      "tempo_estimado": "30-45 min",
+      "pedido_minimo": 35.00
+    },
+    {
+      "bairro": "Vila Oliveira",
+      "valor_entrega": 9.00,
+      "tempo_estimado": "35-45 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Alto do Ipiranga",
+      "valor_entrega": 8.00,
+      "tempo_estimado": "30-45 min",
+      "pedido_minimo": 35.00
+    },
+    {
+      "bairro": "Mogi Moderno",
+      "valor_entrega": 9.00,
+      "tempo_estimado": "35-50 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Socorro",
+      "valor_entrega": 10.00,
+      "tempo_estimado": "35-50 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Vila Mogilar",
+      "valor_entrega": 10.00,
+      "tempo_estimado": "35-50 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Ponte Grande",
+      "valor_entrega": 11.00,
+      "tempo_estimado": "40-55 min",
+      "pedido_minimo": 45.00
+    },
+    {
+      "bairro": "César de Souza",
+      "valor_entrega": 12.00,
+      "tempo_estimado": "40-60 min",
+      "pedido_minimo": 50.00
+    },
+    {
+      "bairro": "Brás Cubas",
+      "valor_entrega": 7.00,
+      "tempo_estimado": "25-40 min",
+      "pedido_minimo": 30.00
+    },
+    {
+      "bairro": "Jundiapeba",
+      "valor_entrega": 10.00,
+      "tempo_estimado": "35-50 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Vila Industrial",
+      "valor_entrega": 10.00,
+      "tempo_estimado": "35-50 min",
+      "pedido_minimo": 40.00
+    },
+    {
+      "bairro": "Jardim Universo",
+      "valor_entrega": 8.00,
+      "tempo_estimado": "30-45 min",
+      "pedido_minimo": 35.00
+    },
+    {
+      "bairro": "Rodeio",
+      "valor_entrega": 12.00,
+      "tempo_estimado": "40-60 min",
+      "pedido_minimo": 50.00
+    },
+    {
+      "bairro": "Sabaúna",
+      "valor_entrega": 18.00,
+      "tempo_estimado": "55-75 min",
+      "pedido_minimo": 70.00
+    },
+    {
+      "bairro": "Taiaçupeba",
+      "valor_entrega": 20.00,
+      "tempo_estimado": "60-80 min",
+      "pedido_minimo": 80.00
+    }
+  ]
+}
